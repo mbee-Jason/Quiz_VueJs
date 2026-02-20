@@ -1,0 +1,163 @@
+{
+  "title": "Quiz de Culture Générale en Informatique",
+  "minimum_score": 4,
+  "sucess_message": "Félicitations ! Vous avez réussi le quiz.",
+  "failure_message": "Dommage ! Vous avez échoué le quiz. Essayez à nouveau pour améliorer votre score.",
+  "questions": [
+    {
+      "question": "Quel langage est utilisé pour structurer une page web ?",
+      "choices": ["HTML", "CSS", "JavaScript", "PHP"],
+      "correct_answer": "HTML"
+    },
+    {
+      "question": "Quel langage sert à styliser une page web ?",
+      "choices": ["Python", "HTML", "CSS", "C++"],
+      "correct_answer": "CSS"
+    },
+    {
+      "question": "Quel langage s'exécute côté navigateur ?",
+      "choices": ["Java", "C#", "JavaScript", "PHP"],
+      "correct_answer": "JavaScript"
+    },
+    {
+      "question": "Quel langage est principalement côté serveur ?",
+      "choices": ["PHP", "HTML", "CSS", "Figma"],
+      "correct_answer": "PHP"
+    },
+    {
+      "question": "Que signifie API ?",
+      "choices": [
+        "Application Programming Interface",
+        "Advanced Program Internet",
+        "Automatic Page Integration",
+        "Application Process Internal"
+      ],
+      "correct_answer": "Application Programming Interface"
+    },
+    {
+      "question": "Quelle balise HTML crée un lien ?",
+      "choices": ["<a>", "<p>", "<img>", "<link>"],
+      "correct_answer": "<a>"
+    },
+    {
+      "question": "Quelle propriété CSS change la couleur du texte ?",
+      "choices": ["background", "color", "font-style", "text-color"],
+      "correct_answer": "color"
+    },
+    {
+      "question": "Quel mot-clé JS déclare une constante ?",
+      "choices": ["let", "var", "const", "static"],
+      "correct_answer": "const"
+    },
+    {
+      "question": "Quel framework PHP est très populaire ?",
+      "choices": ["Laravel", "React", "Vue", "Angular"],
+      "correct_answer": "Laravel"
+    },
+    {
+      "question": "Quelle méthode JS affiche dans la console ?",
+      "choices": ["print()", "echo()", "console.log()", "write()"],
+      "correct_answer": "console.log()"
+    },
+    {
+      "question": "Quelle balise affiche une image ?",
+      "choices": ["<image>", "<img>", "<src>", "<picture>"],
+      "correct_answer": "<img>"
+    },
+    {
+      "question": "Quel attribut HTML pour un champ obligatoire ?",
+      "choices": ["required", "need", "mandatory", "validate"],
+      "correct_answer": "required"
+    },
+    {
+      "question": "Quelle méthode transforme JSON en objet JS ?",
+      "choices": ["JSON.parse()", "JSON.stringify()", "JSON.object()", "JSON.convert()"],
+      "correct_answer": "JSON.parse()"
+    },
+    {
+      "question": "Quelle méthode transforme objet JS en JSON ?",
+      "choices": ["JSON.toString()", "JSON.parse()", "JSON.stringify()", "JSON.encode()"],
+      "correct_answer": "JSON.stringify()"
+    },
+    {
+      "question": "Quel symbole sert aux commentaires JS sur une ligne ?",
+      "choices": ["//", "<!-- -->", "##", "**"],
+      "correct_answer": "//"
+    },
+    {
+      "question": "Quelle balise contient le JS dans HTML ?",
+      "choices": ["<js>", "<javascript>", "<script>", "<code>"],
+      "correct_answer": "<script>"
+    },
+    {
+      "question": "Quelle propriété CSS centre horizontalement un bloc avec margin auto ?",
+      "choices": ["margin: auto", "align: center", "center: true", "position: center"],
+      "correct_answer": "margin: auto"
+    },
+    {
+      "question": "Quelle boucle JS parcourt un tableau ?",
+      "choices": ["for", "loop", "repeat", "iterate"],
+      "correct_answer": "for"
+    },
+    {
+      "question": "Quel opérateur compare valeur ET type ?",
+      "choices": ["==", "=", "===", "!="],
+      "correct_answer": "==="
+    },
+    {
+      "question": "Quel attribut HTML donne un identifiant unique ?",
+      "choices": ["class", "name", "id", "key"],
+      "correct_answer": "id"
+    },
+    {
+      "question": "Quelle propriété CSS met en gras ?",
+      "choices": ["font-weight", "text-bold", "bold", "font-style"],
+      "correct_answer": "font-weight"
+    },
+    {
+      "question": "Quel type d'entrée pour un email ?",
+      "choices": ["text", "mail", "email", "message"],
+      "correct_answer": "email"
+    },
+    {
+      "question": "Quelle fonction JS exécute après un délai ?",
+      "choices": ["setTimeout()", "setInterval()", "delay()", "timeout()"],
+      "correct_answer": "setTimeout()"
+    },
+    {
+      "question": "Quel framework front-end est réactif ?",
+      "choices": ["Vue", "Laravel", "Django", "Flask"],
+      "correct_answer": "Vue"
+    },
+    {
+      "question": "Quelle méthode ajoute un élément à un tableau ?",
+      "choices": ["add()", "push()", "insert()", "append()"],
+      "correct_answer": "push()"
+    },
+    {
+      "question": "Quel mot-clé crée une fonction en JS ?",
+      "choices": ["method", "function", "def", "func"],
+      "correct_answer": "function"
+    },
+    {
+      "question": "Quelle propriété CSS gère l'espace intérieur ?",
+      "choices": ["margin", "padding", "spacing", "border"],
+      "correct_answer": "padding"
+    },
+    {
+      "question": "Quelle propriété CSS gère l'espace extérieur ?",
+      "choices": ["margin", "padding", "outside", "gap"],
+      "correct_answer": "margin"
+    },
+    {
+      "question": "Quel protocole sécurisé pour le web ?",
+      "choices": ["HTTP", "FTP", "HTTPS", "TCP"],
+      "correct_answer": "HTTPS"
+    },
+    {
+      "question": "Quel format d'échange de données est léger ?",
+      "choices": ["XML", "JSON", "HTML", "TXT"],
+      "correct_answer": "JSON"
+    }
+  ]
+}
